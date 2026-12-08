@@ -1,10 +1,17 @@
-![GitHub Release](https://img.shields.io/github/release-date/chrpow/fvtt-token-action-hud-shadowdark)
-![All Versions](https://img.shields.io/github/downloads/chrpow/fvtt-token-action-hud-shadowdark/total)
-![Latest Version](https://img.shields.io/github/downloads/chrpow/fvtt-token-action-hud-shadowdark/latest/module.zip)
-
 # Token Action HUD Shadowdark
 
-If you like Token Action HUD Shadowdark, consider supporting me by purchasing one of my [Shadowdark products](https://lettersfromthedark.com/).
+> **Fork for Foundry VTT 14 and Shadowdark 4.x.** The original module is by [chrpow](https://github.com/chrpow/fvtt-token-action-hud-shadowdark), based on Larkinabout's work. If you like it, consider supporting the original author by purchasing one of their [Shadowdark products](https://lettersfromthedark.com/).
+
+Target versions: Foundry VTT 14.370, Shadowdark RPG 4.1.2, Token Action HUD Core 2.1.2 (checked against their source code).
+
+## Changes in 3.0.0
+- Wands, scrolls and NPC spells work with the new Shadowdark 4.x data.
+- Class abilities without a stat no longer break the HUD.
+- Item, talent and feature cards, and light sources, use the 4.x system methods.
+- Attack and spell bonuses come from the system, so talents and effects are included.
+- Thrown melee weapons roll as ranged attacks.
+- NPC attacks with double near or near line ranges are listed.
+- An error in one section no longer hides the whole HUD.
 
 Token Action HUD Shadowdark is a repositionable HUD of actions for a selected token.
 
@@ -22,12 +29,12 @@ This is an add-on module to [Larkinabout's Token Action HUD Core](https://github
 
 1. On Foundry VTT's **Configuration and Setup** screen, go to **Add-on Modules**
 2. Click **Install Module**
-3. In the Manifest URL field, paste: `https://github.com/chrpow/fvtt-token-action-hud-shadowdark/releases/latest/download/module.json`
+3. In the Manifest URL field, paste: `https://github.com/carloswithe/fvtt-token-action-hud-shadowdark/releases/latest/download/module.json`
 4. Click **Install** next to the pasted Manifest URL
 
 ## Required Modules
 
-**IMPORTANT** - Token Action HUD Shadowdark requires the [Token Action HUD Core](https://foundryvtt.com/packages/token-action-hud-core) module to be installed.
+**IMPORTANT** - Token Action HUD Shadowdark requires the [Token Action HUD Core](https://foundryvtt.com/packages/token-action-hud-core) module (2.1 or later) to be installed, along with the [socketlib](https://foundryvtt.com/packages/socketlib) module it depends on.
 
 ## Recommended Modules
 Token Action HUD uses the [Color Picker](https://foundryvtt.com/packages/color-picker) library module for its color picker settings.
